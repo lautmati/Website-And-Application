@@ -1,0 +1,24 @@
+{
+  "name": "BDG Ultra 100",
+  "short_name": "BDG Ultra",
+  "description": "Bandung Ultra Trail Running Event",
+  "start_url": "/bdg_ultra/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#dc2626",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://bdg100.id/assets/image/logobdg100.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://bdg100.id/assets/image/logobdg100.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
